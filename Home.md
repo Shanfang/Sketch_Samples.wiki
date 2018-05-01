@@ -2,3 +2,11 @@
 
 This repo contains implementation of sketching algorithms for size of join estimation. The update performance of sketches can be significantly improved if only a sample of the data is sketched, without significant degradation in the accuracy. In this repo, Bernoulli sampling is used. For details of the sampling algorithms and sketching techniques, please checkout the references page.
 
+## Prerequisite
+### Install GSL
+If you are using Mac, follow these steps:
+1. launch the terminal
+2. run <br/>`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null`
+3. run <br/>`brew install gsl`
+
+For other systems, please checkout the documentation on [GSL](https://www.gnu.org/software/gsl/doc/html/index.html)
