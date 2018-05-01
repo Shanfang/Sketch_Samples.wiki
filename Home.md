@@ -10,3 +10,15 @@ If you are using Mac, follow these steps:
 3. run <br/>`brew install gsl`
 
 For other systems, please checkout the documentation on [GSL](https://www.gnu.org/software/gsl/doc/html/index.html)
+## How to run the code
+1. run `make`
+2. run `./sketch_bernoulli_sampling.out` followed by the following parameters: 
+<br/>dom_size 
+<br/>tuples_no
+<br/>buckets_no
+<br/>rows_no 
+<br/>DIST_PARAM 
+<br/>DIST_SHUFF 
+<br/>SAMP_PROB 
+<br/>num_runs
+3. run `make clean` to remove all intermediate files.
