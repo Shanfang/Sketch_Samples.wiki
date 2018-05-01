@@ -16,3 +16,13 @@ where C is the scaling factor.
 1) F and G are different and samples are obtained independently.
 2) F and G are identical, compute size of self-join.
 
+### Proposition of size of join
+<br/>Estimator:
+<p align="center">
+<img src="https://github.com/Shanfang/Sketch_Samples/blob/master/charts/gen_estimator.png" width="150" height="30"></p>
+<br/>Expectation:
+<p align="center">
+<img src="https://github.com/Shanfang/Sketch_Samples/blob/master/charts/gen_expectation.png" width="220" height="50"></p>
+<br/>Variance:
+<p align="center">
+<img src="https://github.com/Shanfang/Sketch_Samples/blob/master/charts/gen_var.png" width="400" height="100"></p>
