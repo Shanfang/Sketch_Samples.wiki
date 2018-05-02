@@ -23,11 +23,11 @@ For other systems, please checkout the documentation on [GSL](https://www.gnu.or
 <br/>num_runs
 3. run `make clean` to remove all intermediate files.
 ## Notes about input arguments
-1. dom_size defines the size of domain for I
-2. tuples_no defines the number of tuples in a relation
-3. buckets_no defines the number of buckets when generating sketch
-4. row_no defines number of rows for the generated sketch
-5. DIST_PARAM determines the shape of zipf’s distribution.
-6. DIST_SHUFF is the decor_param. decor_param = 0 corresponds to complete randomness; decor_param = 1 corresponds to complete positive correlation or identical relations
-7. bernoulli_p set the probability p for Bernoulli sampling
-8. runs_no defines number of runs for test
+1. `dom_size` defines the size of domain for I
+2. `tuples_no` defines the number of tuples in a relation
+3. `buckets_no` defines the number of buckets when generating sketch
+4. `row_no` defines number of rows for the generated sketch
+5. `DIST_PARAM` determines the shape of zipf’s distribution.
+6. `DIST_SHUFF` is the decor_param. decor_param = 0 corresponds to complete randomness; decor_param = 1 corresponds to complete positive correlation or identical relations
+7. `bernoulli_p` set the probability p for Bernoulli sampling
+8. `runs_no` defines number of runs for test
